@@ -1,3 +1,13 @@
+---
+xi: 1
+what: 提案 — DIT R5 遊戲式導航概念評估：魚骨微縮導航＋大型地圖 (concept proposal: gameful navigation for R5)
+tags: [proposal, dit, navigation]
+aliases: [提案單, 遊戲式導航, 魚骨地圖, gameful navigation concept]
+date: 2026-07-19
+kind: proposal
+status: spent
+status_note: UX decisions approved and replaced in content by PSM_R5_GUIDED_NAVIGATION_v1.0.md; R5 shipped (ROUNDS.md)
+---
 # DIT R5 遊戲式導航概念評估 v0.1
 
 日期：2026-07-19
