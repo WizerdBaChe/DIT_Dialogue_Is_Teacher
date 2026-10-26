@@ -1,4 +1,5 @@
 # Dependencies
+# class: regenerable
 node_modules/
 
 # Build output
@@ -12,10 +13,12 @@ archive/
 .tmp/
 
 # Test / coverage
+# class: regenerable
 coverage/
 .vitest-cache/
 
 # Env files
+# class: secret
 .env
 .env.*
 !.env.example
@@ -31,6 +34,7 @@ yarn-debug.log*
 yarn-error.log*
 
 # Editor / IDE
+# class: regenerable
 .vscode/*
 !.vscode/extensions.json
 .idea/
@@ -38,6 +42,7 @@ yarn-error.log*
 *.swo
 
 # OS files
+# class: regenerable
 .DS_Store
 Thumbs.db
 desktop.ini
