@@ -3,13 +3,22 @@
 node_modules/
 
 # Build output
+# class: regenerable
 dist/
 dist-*/
+
+# Release packages.
 releases/
+
+# TypeScript incremental build info.
+# class: regenerable
 *.tsbuildinfo
 
 # Local-only / scratch
 archive/
+
+# Temporary files.
+# class: regenerable
 .tmp/
 
 # Test / coverage
