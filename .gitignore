@@ -15,6 +15,7 @@ releases/
 *.tsbuildinfo
 
 # Local-only / scratch
+# class: retired
 archive/
 
 # Temporary files.
@@ -33,6 +34,7 @@ coverage/
 !.env.example
 
 # R8: runtime-fetched BYOK config (INV-R8-3); dit.config.example.json stays tracked
+# class: secret
 dit.config.json
 
 # Logs
