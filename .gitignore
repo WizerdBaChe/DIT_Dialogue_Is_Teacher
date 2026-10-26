@@ -38,6 +38,7 @@ coverage/
 dit.config.json
 
 # Logs
+# class: regenerable
 *.log
 npm-debug.log*
 pnpm-debug.log*
@@ -59,4 +60,5 @@ Thumbs.db
 desktop.ini
 
 # Agents
+# class: human-authored
 .claude/
