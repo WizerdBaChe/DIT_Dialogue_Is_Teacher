@@ -1,3 +1,6 @@
+# Default: LF (~/.claude/rules/line-endings.md, D-075)
+* text=auto eol=lf
+
 
 # --- CRLF: Windows-native loaders (~/.claude/rules/line-endings.md, D-075) ---
 *.bat text eol=crlf
