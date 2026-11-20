@@ -1,0 +1,4 @@
+
+# --- CRLF: Windows-native loaders (~/.claude/rules/line-endings.md, D-075) ---
+*.bat text eol=crlf
+*.ps1 text eol=crlf
