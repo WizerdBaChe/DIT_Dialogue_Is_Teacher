@@ -1,0 +1,8 @@
+{
+  "exempt": [
+    {
+      "path": "docs/rounds/**",
+      "why": "Frozen evidence, closed to annotation (AGENTS.md); read each round's status in docs/rounds/ROUNDS.md"
+    }
+  ]
+}
